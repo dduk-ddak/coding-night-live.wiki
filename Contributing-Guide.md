@@ -1,4 +1,4 @@
-# Contributing Guide
+## Contributing Guide
 
 If you’re looking to contribute to **Coding-Night-Live**, then please read on-we encourage contributions both large and small, from both novice and seasoned developers.
 

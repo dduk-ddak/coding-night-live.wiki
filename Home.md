@@ -1,6 +1,6 @@
-![CNL logo](https://github.com/dduk-ddak/coding-night-live-doc/blob/master/images/logo-transparent.png)
-
 ## Welcome to the coding-night-live wiki!
+
+![CNL logo](https://github.com/dduk-ddak/coding-night-live-doc/blob/master/images/logo-transparent.png)
 
 coding-night-live is a Web-Based Communication Application for codelabs.
 

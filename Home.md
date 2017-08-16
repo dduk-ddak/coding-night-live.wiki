@@ -2,7 +2,7 @@
 
 ![CNL logo](https://github.com/dduk-ddak/coding-night-live-doc/blob/master/images/logo-transparent.png)
 
-coding-night-live is a Web-Based Communication Application for codelabs.
+**coding-night-live** is a Web-Based Communication Application for codelabs.
 
 > Codelab is a fun step-by-step, seminar-based approach to developing a software together.
 
